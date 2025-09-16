@@ -1,0 +1,7 @@
+print("Dilshod")
+print(784+256)
+print("mars","Venera","yupiter","Yer", sep=" D&D ")
+print("Merkuriy", end=" va ")
+print("Neptun","saturn")
+print("eedd dhuiegxhj ubgeuh", end="$", sep="??")
+print("fhgdfh")
